@@ -1,0 +1,10 @@
+# Python/Ansible/Docker
+*.pyc
+__pycache__/
+*.log
+*.env
+*.pem
+*.key
+
+# SSH keys
+.ssh/
